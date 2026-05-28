@@ -1,0 +1,29 @@
+{
+  "website": [
+    {
+      "url": "https://www.lookupplainly.com/people-search",
+      "anchor": "people-search limits on Lookup Plainly",
+      "path": "/people-search"
+    },
+    {
+      "url": "https://www.lookupplainly.com/what-is-fcra",
+      "anchor": "FCRA basics on Lookup Plainly",
+      "path": "/what-is-fcra"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/lookup-plainly/lookup-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/fcra-lookup-boundary-guide",
+      "anchor": "fcra-lookup-boundary-guide"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/data-broker-opt-out-resource-map",
+      "anchor": "data-broker-opt-out-resource-map"
+    }
+  ],
+  "official": []
+}
